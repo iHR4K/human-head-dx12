@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\sergei\Desktop\humanhead-dx12\humanhead-dx12\dx12\App.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\sergei\Desktop\humanhead-dx12\humanhead-dx12\dx12\D3DApp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\sergei\Desktop\humanhead-dx12\humanhead-dx12\dx12\D3DUtil.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\sergei\Desktop\humanhead-dx12\humanhead-dx12\dx12\FrameResource.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\sergei\Desktop\humanhead-dx12\humanhead-dx12\dx12\ShadowMap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{2532E0EF-3FEE-3D3B-8A51-0F57837FDC2A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

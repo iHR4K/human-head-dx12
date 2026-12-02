@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "humanhead", "humanhead.vcxproj", "{2992B105-E186-3614-9BB3-98811F44FC6A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		MinSizeRel|x64 = MinSizeRel|x64
+		Release|x64 = Release|x64
+		RelWithDebInfo|x64 = RelWithDebInfo|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2992B105-E186-3614-9BB3-98811F44FC6A}.Debug|x64.ActiveCfg = Debug|x64
+		{2992B105-E186-3614-9BB3-98811F44FC6A}.Debug|x64.Build.0 = Debug|x64
+		{2992B105-E186-3614-9BB3-98811F44FC6A}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{2992B105-E186-3614-9BB3-98811F44FC6A}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{2992B105-E186-3614-9BB3-98811F44FC6A}.Release|x64.ActiveCfg = Release|x64
+		{2992B105-E186-3614-9BB3-98811F44FC6A}.Release|x64.Build.0 = Release|x64
+		{2992B105-E186-3614-9BB3-98811F44FC6A}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{2992B105-E186-3614-9BB3-98811F44FC6A}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {70056E03-A7C1-372E-BB98-D376A6C7DAFD}
+	EndGlobalSection
+EndGlobal
